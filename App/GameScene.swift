@@ -403,11 +403,11 @@ final class GameScene: SKScene {
         let ringAction = SKAction.repeatForever(SKAction.sequence([
             SKAction.group([
                 SKAction.scale(to: 1.18, duration: 0.55),
-                SKAction.fadeOpacity(to: 0.5, duration: 0.55)
+                SKAction.fadeAlpha(to: 0.5, duration: 0.55)
             ]),
             SKAction.group([
                 SKAction.scale(to: 1.0, duration: 0.55),
-                SKAction.fadeOpacity(to: 1.0, duration: 0.55)
+                SKAction.fadeAlpha(to: 1.0, duration: 0.55)
             ])
         ]))
         ring.run(ringAction)
@@ -791,11 +791,11 @@ final class GameScene: SKScene {
         targetPin.run(SKAction.repeatForever(SKAction.sequence([
             SKAction.group([
                 SKAction.scale(to: 1.15, duration: 0.5),
-                SKAction.fadeOpacity(to: 0.55, duration: 0.5)
+                SKAction.fadeAlpha(to: 0.55, duration: 0.5)
             ]),
             SKAction.group([
                 SKAction.scale(to: 0.95, duration: 0.5),
-                SKAction.fadeOpacity(to: 1.0, duration: 0.5)
+                SKAction.fadeAlpha(to: 1.0, duration: 0.5)
             ])
         ])))
     }
